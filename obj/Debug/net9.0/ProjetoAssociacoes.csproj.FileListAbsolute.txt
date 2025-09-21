@@ -1,0 +1,14 @@
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\bin\Debug\net9.0\ProjetoAssociacoes.exe
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\bin\Debug\net9.0\ProjetoAssociacoes.deps.json
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\bin\Debug\net9.0\ProjetoAssociacoes.runtimeconfig.json
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\bin\Debug\net9.0\ProjetoAssociacoes.dll
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\bin\Debug\net9.0\ProjetoAssociacoes.pdb
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\obj\Debug\net9.0\ProjetoAssociacoes.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\obj\Debug\net9.0\ProjetoAssociacoes.AssemblyInfoInputs.cache
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\obj\Debug\net9.0\ProjetoAssociacoes.AssemblyInfo.cs
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\obj\Debug\net9.0\ProjetoAssociacoes.csproj.CoreCompileInputs.cache
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\obj\Debug\net9.0\ProjetoAssociacoes.dll
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\obj\Debug\net9.0\refint\ProjetoAssociacoes.dll
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\obj\Debug\net9.0\ProjetoAssociacoes.pdb
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\obj\Debug\net9.0\ProjetoAssociacoes.genruntimeconfig.cache
+C:\Users\Diego Matias\OneDrive\Desktop\ProjetoAssociacoes\obj\Debug\net9.0\ref\ProjetoAssociacoes.dll
